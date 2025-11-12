@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.landingPageContainer{
+  height: 100vh;
+  width: 100vw;
+  background: url("/public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.landingPageContainer nav{
+  padding-inline:1.2rem;
+  padding-block: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.landingPageContainer nav h2{
+  font-size: 1.8rem;
+  font-weight: 500;
+  }
+
+.landingPageContainer nav .navList{
+  display: flex;
+  gap: 1.6rem;
+  cursor: pointer;
+}
+.landingMainContainer{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 3rem;
+}
+
+.landingMainContainer .leftSection{
+    margin-left: 6rem;
+    margin-top: 10rem;
+}
+
+.leftSection h1{
+  font-size: 4rem;
+}
+.leftSection h3{
+  font-size: 1.7rem;
+  font-weight: 400;
+  margin-top: 1rem;
+  
+}
+.leftSection div[role='button']{
+  display: flex;               
+  align-items: center;         
+  justify-content: center;     
+  background-color: #D97500;
+  margin: 1.5rem;
+  margin-left: 7rem;
+  width: 13rem;                
+  height: 3rem;                
+  border-radius: 6px;  
+  
+}
+.leftSection div[role='button'] a{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+text-decoration: none;
+color: white;
+text-align: center;
+height: 3rem;
+font-size: 1.3rem;
+width: 13rem;
+
+}
+
+.rightSection img{
+  padding-top: 5rem;
+  height: 70vh;
+  width: auto;
+}
+
+
+
+.landingPageContainer nav p:hover{
+  text-decoration: underline 2px white  ;
+  color: rgb(114, 114, 114);
+}
